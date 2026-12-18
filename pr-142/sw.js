@@ -1,4 +1,4 @@
-//#region src/sw/sw-router.ts
+// src/sw/sw-router.ts
 var e = "/__pages__/";
 function t(t) {
 	if (!t.startsWith(e)) return null;
@@ -13,8 +13,7 @@ function t(t) {
 function n(t) {
 	return t.startsWith(e);
 }
-//#endregion
-//#region src/sw/sw-opfs.ts
+// src/sw/sw-opfs.ts
 var r = {
 	".html": "text/html",
 	".htm": "text/html",
@@ -63,8 +62,7 @@ async function a(e, t, n) {
 		});
 	}
 }
-//#endregion
-//#region src/sw/sw.ts
+// src/sw/sw.ts
 var o = "0.1.0";
 self.addEventListener("install", () => {
 	self.skipWaiting();
@@ -87,7 +85,6 @@ async function s(e) {
 self.addEventListener("message", (e) => {
 	e.data;
 });
-//#endregion
 export { o as SW_VERSION };
 
 //# sourceMappingURL=sw.js.map
